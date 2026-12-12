@@ -1,4 +1,7 @@
 [advisories]
+# cargo-deny only checks direct dependencies for unmaintained crates by
+# default, and most of this tree ships inside the wheel.
+unmaintained = "all"
 ignore = [
     # Unmaintained notices with no fixed release, both reached only through
     # the fastembed feature. Revisit when fastembed drops them.
