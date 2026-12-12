@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.3] - 2026-12-12
+
+Dependency security fixes. No behavior changes.
+
+- serde_json 1.0.157 and url 2.5.9, which clear RUSTSEC-2026-0649,
+  RUSTSEC-2026-0650, RUSTSEC-2026-0659 and RUSTSEC-2026-0592. serde
+  and pin-project-lite move off yanked releases.
+- The Hermes plugin requires `zeromem>=0.4.3`, so an existing install
+  moves to this release when the catalog entry updates.
+
 ## [0.4.2] - 2026-11-11
 
 "Last session" questions work on real stores.
